@@ -26,7 +26,7 @@ async function renderRecipePng(browser, file) {
 }
 
 (async () => {
-  const server = await serve(), base = 'http://localhost:' + server.address().port + '/';
+  const server = await serve(), base = process.env.LIVE_URL || ('http://localhost:' + server.address().port + '/');
   const browser = await puppeteer.launch({ executablePath: process.env.CHROME_PATH || '/usr/bin/google-chrome', headless: 'new', args: ['--no-sandbox', '--disable-gpu'] });
   const img = path.join(__dirname, 'ocr-sample.png'); await renderRecipePng(browser, img);
   for (const vp of [{ name: 'phone', width: 390, height: 844, mobile: true }, { name: 'desktop', width: 1280, height: 900 }]) {
