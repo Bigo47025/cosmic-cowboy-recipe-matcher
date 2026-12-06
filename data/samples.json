@@ -1,0 +1,42 @@
+[
+  {
+    "id": "green-bean",
+    "title": "Green Bean Casserole",
+    "text": "Green Bean Casserole\n\nIngredients\n2 cans (14.5 oz) cut green beans, drained\n1 can cream of mushroom soup\n1/2 cup milk\n1 teaspoon soy sauce\n1/4 teaspoon black pepper\n1 1/3 cups crispy fried onions, divided\n\nDirections\nStir the soup, milk, soy sauce and pepper in a casserole dish. Stir in the green beans and 2/3 cup of the onions.\nBake at 350 degrees for 25 minutes. Top with the remaining onions and bake 5 more minutes."
+  },
+  {
+    "id": "pot-roast",
+    "title": "Slow Cooker Pot Roast",
+    "text": "Slow Cooker Pot Roast\n\nIngredients\n3 lb beef chuck roast\n2 cups beef broth\n1 tsp garlic powder\n1 tsp onion powder\n1 tsp dried oregano\n4 carrots, cut in chunks\n1 lb baby potatoes\n1 tbsp cornstarch\n\nInstructions\nSeason the roast and place in the slow cooker with the carrots and potatoes. Pour the beef broth over the top. Cook on low 8 hours. Thicken the juices with cornstarch for a gravy."
+  },
+  {
+    "id": "sloppy",
+    "title": "Weeknight Sloppy Joes",
+    "text": "Weeknight Sloppy Joes\n\nIngredients\n2 lb ground beef\n1 cup ketchup\n1/2 cup beef broth\n2 tbsp brown sugar\n2 tsp paprika\n2 tsp chili powder\n1 tsp onion powder\n1 tsp dry mustard\n1 tsp salt\n1/2 tsp black pepper\n8 hamburger buns\n\nDirections\nBrown the beef and drain. Stir in the rest and simmer 10 minutes until thick. Serve on buns."
+  },
+  {
+    "id": "chicken-noodle",
+    "title": "Easy Chicken Noodle Soup",
+    "text": "Easy Chicken Noodle Soup\n\nIngredients\n8 cups chicken broth\n2 cups diced cooked chicken\n3 carrots, sliced\n2 stalks celery, sliced\n2 cups egg noodles\n1 tsp poultry seasoning\n1/2 tsp celery seed\nSalt and pepper\n\nDirections\nSimmer the carrots and celery in the broth 10 minutes. Add the noodles and chicken and cook until tender. Season with salt and pepper."
+  },
+  {
+    "id": "pancakes",
+    "title": "Fluffy Buttermilk Pancakes",
+    "text": "Fluffy Buttermilk Pancakes\n\nIngredients\n2 cups all-purpose flour\n2 tbsp sugar\n2 tsp baking powder\n1/2 tsp baking soda\n1/2 tsp salt\n2 cups buttermilk\n2 eggs\n4 tbsp melted butter\n\nDirections\nWhisk the dry ingredients. Whisk the buttermilk, eggs and butter and stir into the dry ingredients until just combined. Rest 10 minutes, then cook the pancakes on a hot griddle."
+  },
+  {
+    "id": "biscuits-gravy",
+    "title": "Biscuits and Sausage Gravy",
+    "text": "Biscuits and Sausage Gravy\n\nIngredients\n2 1/2 cups all-purpose flour\n1 tbsp baking powder\n1 tsp salt\n1 tsp sugar\n6 tbsp cold butter\n1 cup cold buttermilk\n1 lb breakfast sausage\n1/4 cup flour\n3 cups milk\n1 tsp black pepper\n\nDirections\nCut butter into the dry ingredients and stir in buttermilk. Bake the biscuits at 450 for 12 minutes. Brown the sausage, stir in the flour, then the milk, and simmer until the gravy thickens."
+  },
+  {
+    "id": "garlic-pasta",
+    "title": "Creamy Garlic Chicken Pasta",
+    "text": "Creamy Garlic Chicken Pasta\n\nIngredients\n12 oz fettuccine\n2 chicken breasts, sliced\n4 cloves garlic, minced\n1 1/2 cups heavy cream\n1/2 cup grated Parmesan\n2 tbsp butter\n2 tbsp chopped parsley\n\nDirections\nCook the pasta. Sear the chicken, add the garlic, stir in the cream and simmer. Add the Parmesan and toss with the pasta."
+  },
+  {
+    "id": "chili-cornbread",
+    "title": "Cornbread Muffins with Chili",
+    "text": "Cornbread Muffins\n\nIngredients\n1 cup yellow cornmeal\n1 cup all-purpose flour\n1/4 cup sugar\n1 tbsp baking powder\n1/2 tsp salt\n1 cup milk\n1 egg\n1/4 cup melted butter\n\nDirections\nWhisk everything together and fill a greased muffin tin. Bake at 400 for 15 minutes. Serve with chili."
+  }
+]

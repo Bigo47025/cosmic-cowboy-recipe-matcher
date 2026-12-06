@@ -1,0 +1,1125 @@
+{
+  "version": 1,
+  "about": "Cosmic Cowboy dry-mix jars. Names, ingredients, allergens, yields and label directions are copied from the jar labels. Everything marked source 'tip' is general cooking guidance, not a label claim. The label on the jar is always the final word.",
+  "pickupNote": "Pickup in Greendale, Indiana.",
+  "flavorTags": [
+    "savory",
+    "creamy",
+    "garlic",
+    "onion",
+    "peppery",
+    "smoky",
+    "sweet",
+    "tangy",
+    "herby",
+    "hearty",
+    "comfort",
+    "breakfast",
+    "buttery",
+    "spicy"
+  ],
+  "jars": [
+    {
+      "id": "buttermilk-biscuits",
+      "name": "Buttermilk Biscuits",
+      "short": "Biscuits",
+      "emoji": "🥐",
+      "color": "#e8b84a",
+      "tagline": "Light, fluffy, southern-style biscuits",
+      "description": "Everything is measured for you, so you can turn out a pan of light, fluffy, southern-style biscuits without the fuss. Pairs with the Country Gravy mix.",
+      "ingredients": [
+        "All-purpose flour",
+        "baking powder",
+        "sugar",
+        "sea salt",
+        "baking soda"
+      ],
+      "contains": "Wheat. Finished biscuits also contain milk from the butter and buttermilk you add.",
+      "sizes": [
+        "8 oz",
+        "32 oz",
+        "64 oz"
+      ],
+      "yield": "The 8 oz jar makes 10 biscuits.",
+      "labelDirections": "Heat oven to 450°F. Cut 4 Tbsp cold butter into one full jar of mix until crumbly. Stir in 6 Tbsp cold buttermilk just until combined. Fold 3-4 times to a final thickness of 3/4 inch. Cut into circles and bake touching, 12-15 minutes or until golden.",
+      "tags": [
+        "breakfast",
+        "buttery",
+        "comfort"
+      ],
+      "bestFor": [
+        "Biscuits",
+        "Biscuits and gravy",
+        "Breakfast sandwiches",
+        "Strawberry shortcake"
+      ],
+      "dishes": [
+        "biscuits"
+      ],
+      "keywords": [
+        "biscuit",
+        "biscuits",
+        "shortcake",
+        "buttermilk"
+      ],
+      "usage": {
+        "amount": "One full 8 oz jar + 4 Tbsp cold butter + 6 Tbsp cold buttermilk makes 10 biscuits.",
+        "source": "label"
+      },
+      "howToAdd": "Use the jar as your dry base: cut in cold butter until crumbly, then stir in cold buttermilk just until it comes together.",
+      "whenToAdd": "Right at the start, in place of measuring flour, baking powder, baking soda, sugar and salt.",
+      "swaps": [
+        {
+          "id": "biscuit-base",
+          "label": "Dry base for biscuits",
+          "dish": [
+            "biscuits"
+          ],
+          "match": "\\b(all[- ]purpose flour|plain flour|flour|baking powder|baking soda|bicarbonate|sugar|salt)\\b",
+          "weight": 40,
+          "note": "The jar already holds the flour, baking powder, baking soda, sugar and salt. Keep the butter and buttermilk."
+        },
+        {
+          "id": "biscuit-mix",
+          "label": "Boxed biscuit or baking mix",
+          "match": "\\b(biscuit mix|baking mix|bisquick|jiffy)\\b",
+          "weight": 35,
+          "note": "Swap the boxed mix for the jar. The label directions give the butter and buttermilk."
+        }
+      ],
+      "cues": [
+        {
+          "pattern": "buttermilk",
+          "points": 6,
+          "why": "your recipe uses buttermilk"
+        }
+      ]
+    },
+    {
+      "id": "country-gravy",
+      "name": "Country Gravy",
+      "short": "Country Gravy",
+      "emoji": "🍳",
+      "color": "#f1e3c4",
+      "tagline": "Creamy, peppery gravy for comfort plates",
+      "description": "Made with milk, it cooks up into a creamy gravy that's right at home over biscuits, mashed potatoes or fried chicken.",
+      "ingredients": [
+        "All-purpose flour",
+        "whole milk powder",
+        "cornstarch",
+        "sea salt",
+        "black pepper",
+        "garlic powder",
+        "onion powder",
+        "sugar"
+      ],
+      "contains": "Wheat, milk.",
+      "sizes": [
+        "8 oz",
+        "32 oz",
+        "64 oz"
+      ],
+      "yield": "The 8 oz jar makes about 3 1/2 cups of gravy.",
+      "labelDirections": "Whisk the jar into 3 1/2 cups cool milk. Simmer over medium heat, stirring, 1-2 minutes until thick. Add more milk if you like it thinner.",
+      "tags": [
+        "creamy",
+        "peppery",
+        "comfort",
+        "breakfast",
+        "savory"
+      ],
+      "bestFor": [
+        "Biscuits and gravy",
+        "Mashed potatoes",
+        "Fried chicken",
+        "Chicken fried steak"
+      ],
+      "dishes": [
+        "gravy",
+        "biscuits"
+      ],
+      "keywords": [
+        "gravy",
+        "sausage",
+        "white gravy",
+        "milk gravy"
+      ],
+      "usage": {
+        "amount": "One 8 oz jar whisked into 3 1/2 cups cool milk makes about 3 1/2 cups of gravy.",
+        "source": "label"
+      },
+      "howToAdd": "Whisk the jar into cool milk in a saucepan, then simmer, stirring, until thick. Stir in cooked sausage crumbles if you like (a tip, not a label step).",
+      "whenToAdd": "At the end, once the meat or biscuits are nearly done, so the gravy is hot when you plate.",
+      "swaps": [
+        {
+          "id": "gravy-base",
+          "label": "Homemade white or sausage gravy base",
+          "dish": [
+            "gravy"
+          ],
+          "match": "\\b(all[- ]purpose flour|flour|cornstarch|milk|black pepper|pepper|salt|garlic powder|onion powder)\\b",
+          "weight": 40,
+          "note": "The jar already holds the flour, thickener, salt, pepper, garlic and onion. Keep the milk and any meat."
+        },
+        {
+          "id": "gravy-packet",
+          "label": "Gravy packet or mix",
+          "match": "\\b(country gravy|sausage gravy|white gravy|milk gravy|gravy mix|gravy packet|packet of gravy)\\b",
+          "weight": 35,
+          "note": "Swap the packet for the jar. Whisk into cool milk per the label."
+        }
+      ],
+      "cues": [
+        {
+          "pattern": "sausage|biscuits and gravy|chicken fried|fried steak|hash ?browns",
+          "points": 8,
+          "why": "classic country-gravy territory"
+        }
+      ]
+    },
+    {
+      "id": "chicken-gravy",
+      "name": "Chicken Gravy",
+      "short": "Chicken Gravy",
+      "emoji": "🍗",
+      "color": "#d9a15a",
+      "tagline": "Savory, herby gravy (contains no chicken)",
+      "description": "Contains no chicken. It's made with the Chicken-Style Bouillon and cooks up into a creamy gravy for biscuits, mashed potatoes or fried chicken.",
+      "ingredients": [
+        "All-purpose flour",
+        "whole milk powder",
+        "cornstarch",
+        "nutritional yeast",
+        "sea salt",
+        "onion powder",
+        "garlic powder",
+        "spices",
+        "paprika",
+        "parsley",
+        "black pepper",
+        "sugar"
+      ],
+      "contains": "Wheat, milk.",
+      "sizes": [
+        "8 oz",
+        "32 oz",
+        "64 oz"
+      ],
+      "yield": "The 8 oz jar makes about 3 1/2 cups of gravy.",
+      "labelDirections": "Whisk the jar into 3 1/2 cups cool milk until smooth. Simmer over medium heat, stirring constantly, 2-3 minutes until thick. Add more milk to reach the thickness you like.",
+      "tags": [
+        "creamy",
+        "savory",
+        "herby",
+        "comfort"
+      ],
+      "bestFor": [
+        "Mashed potatoes",
+        "Fried chicken",
+        "Turkey dinner",
+        "Hot open-faced sandwiches"
+      ],
+      "dishes": [
+        "gravy"
+      ],
+      "keywords": [
+        "chicken gravy",
+        "turkey gravy",
+        "poultry",
+        "mashed potatoes",
+        "fried chicken",
+        "turkey"
+      ],
+      "usage": {
+        "amount": "One 8 oz jar whisked into 3 1/2 cups cool milk makes about 3 1/2 cups of gravy.",
+        "source": "label"
+      },
+      "howToAdd": "Whisk the jar into cool milk until smooth, then simmer, stirring constantly, until thick.",
+      "whenToAdd": "At the end, while the meat rests, so the gravy is hot when you plate.",
+      "swaps": [
+        {
+          "id": "chicken-gravy-packet",
+          "label": "Chicken or poultry gravy",
+          "match": "\\b(chicken gravy|turkey gravy|poultry gravy|gravy mix|gravy packet|packet of gravy|brown gravy)\\b",
+          "weight": 35,
+          "note": "Swap the packet or can for the jar. Whisk into cool milk per the label."
+        },
+        {
+          "id": "chicken-gravy-base",
+          "label": "Homemade pan-gravy thickener",
+          "dish": [
+            "gravy"
+          ],
+          "match": "\\b(flour|cornstarch|chicken broth|chicken stock|milk)\\b",
+          "weight": 25,
+          "note": "The jar brings its own thickener and seasoning, so you can skip measuring flour or cornstarch."
+        }
+      ],
+      "cues": [
+        {
+          "pattern": "chicken|turkey|poultry|thanksgiving",
+          "points": 8,
+          "why": "poultry dish: this gravy is made for it"
+        },
+        {
+          "pattern": "mashed potato",
+          "points": 6,
+          "why": "mashed potatoes want gravy"
+        }
+      ]
+    },
+    {
+      "id": "cornbread",
+      "name": "Cornbread",
+      "short": "Cornbread",
+      "emoji": "🌽",
+      "color": "#f0c24e",
+      "tagline": "Slightly sweet, golden, tender cornbread",
+      "description": "Slightly sweet, with a tender golden crumb, just right for an 8-inch pan or a batch of muffins. Great beside chili, soup or a Sunday plate.",
+      "ingredients": [
+        "Yellow cornmeal",
+        "all-purpose flour",
+        "sugar",
+        "baking powder",
+        "sea salt"
+      ],
+      "contains": "Wheat. Prepared cornbread also contains milk and egg.",
+      "sizes": [
+        "8 oz",
+        "32 oz",
+        "64 oz"
+      ],
+      "yield": "The 8 oz jar makes one 8-inch round pan.",
+      "labelDirections": "Heat oven to 400°F and grease an 8-inch round pan or a muffin tin. Whisk the egg, milk and butter. Stir in the whole jar until just combined, then rest 3-4 minutes. Bake 15-18 minutes until golden and a toothpick comes out clean. Muffins: about 10, bake 12-15 minutes.",
+      "tags": [
+        "sweet",
+        "comfort",
+        "hearty",
+        "buttery"
+      ],
+      "bestFor": [
+        "Chili night",
+        "Soup and stew",
+        "Cornbread muffins",
+        "Skillet cornbread"
+      ],
+      "dishes": [
+        "cornbread"
+      ],
+      "keywords": [
+        "cornbread",
+        "corn bread",
+        "corn muffin",
+        "cornmeal",
+        "jalapeno cornbread"
+      ],
+      "usage": {
+        "amount": "One 8 oz jar + 1 egg + milk + butter makes one 8-inch pan or about 10 muffins.",
+        "source": "label"
+      },
+      "howToAdd": "Whisk the egg, milk and butter, then stir in the whole jar just until combined. Fold in corn, cheese or jalapeños if you like (a tip).",
+      "whenToAdd": "Mix it while the oven heats, then bake while the main dish simmers so both land hot.",
+      "swaps": [
+        {
+          "id": "cornbread-base",
+          "label": "Dry base for cornbread",
+          "dish": [
+            "cornbread"
+          ],
+          "match": "\\b(yellow cornmeal|cornmeal|corn meal|all[- ]purpose flour|flour|sugar|baking powder|salt)\\b",
+          "weight": 40,
+          "note": "The jar already holds the cornmeal, flour, sugar, baking powder and salt. Keep the egg, milk and butter."
+        },
+        {
+          "id": "corn-muffin-mix",
+          "label": "Boxed corn muffin mix",
+          "match": "\\b(corn muffin mix|cornbread mix|jiffy)\\b",
+          "weight": 35,
+          "note": "Swap the box for the jar, following the label's egg, milk and butter."
+        }
+      ],
+      "cues": [
+        {
+          "pattern": "chili|stew|soup|chowder",
+          "points": 6,
+          "why": "cornbread is the classic side for this"
+        },
+        {
+          "pattern": "stuffing|dressing",
+          "points": 5,
+          "why": "cornbread makes a good base for dressing (tip)"
+        }
+      ]
+    },
+    {
+      "id": "buttermilk-pancake",
+      "name": "Buttermilk Pancake Mix",
+      "short": "Buttermilk Pancake",
+      "emoji": "🥞",
+      "color": "#e9a65c",
+      "tagline": "Thick, fluffy, tangy buttermilk pancakes",
+      "description": "Thick, fluffy, scratch-style buttermilk pancakes with that classic tang and a golden, tender crumb. A Saturday-morning stack.",
+      "ingredients": [
+        "All-purpose flour",
+        "sugar",
+        "baking powder",
+        "baking soda",
+        "sea salt"
+      ],
+      "contains": "Wheat. Prepared pancakes also contain milk and egg.",
+      "sizes": [
+        "8 oz",
+        "16 oz",
+        "32 oz",
+        "64 oz"
+      ],
+      "yield": "The 8 oz jar is one family breakfast: 8 to 10 pancakes.",
+      "labelDirections": "Whisk the buttermilk, egg and butter. Use the whole jar. Stir until just combined; a few lumps are fine. Rest 5-10 minutes. Cook on a greased griddle over medium heat, 1/4 cup batter per pancake, flipping when bubbles form and edges look set, about 2 minutes per side. Add a splash more buttermilk if the batter is too thick.",
+      "tags": [
+        "breakfast",
+        "sweet",
+        "tangy",
+        "comfort"
+      ],
+      "bestFor": [
+        "Saturday pancake stacks",
+        "Blueberry or chocolate chip pancakes",
+        "Breakfast for a crowd"
+      ],
+      "dishes": [
+        "pancakes"
+      ],
+      "keywords": [
+        "pancake",
+        "pancakes",
+        "flapjack",
+        "buttermilk pancake"
+      ],
+      "usage": {
+        "amount": "One 8 oz jar + buttermilk, egg and butter makes 8 to 10 pancakes.",
+        "source": "label"
+      },
+      "howToAdd": "Whisk the buttermilk, egg and butter, stir in the whole jar until just combined, rest 5-10 minutes, then cook on a hot greased griddle. Add berries or chips after you pour (a tip).",
+      "whenToAdd": "Mix and rest the batter first, then heat the griddle.",
+      "swaps": [
+        {
+          "id": "pancake-base",
+          "label": "Dry base for pancakes",
+          "dish": [
+            "pancakes"
+          ],
+          "match": "\\b(all[- ]purpose flour|plain flour|flour|sugar|baking powder|baking soda|salt)\\b",
+          "weight": 40,
+          "note": "The jar already holds the flour, sugar, leavening and salt. Keep the buttermilk, egg and butter."
+        },
+        {
+          "id": "pancake-mix",
+          "label": "Boxed pancake mix",
+          "match": "\\b(pancake mix|pancake batter mix|bisquick)\\b",
+          "weight": 35,
+          "note": "Swap the box for the jar, following the label's buttermilk, egg and butter."
+        }
+      ],
+      "cues": [
+        {
+          "pattern": "buttermilk",
+          "points": 12,
+          "why": "your recipe calls for buttermilk, which this jar is built around"
+        }
+      ]
+    },
+    {
+      "id": "homestyle-pancake",
+      "name": "Homestyle Pancake Mix",
+      "short": "Homestyle Pancake",
+      "emoji": "🥞",
+      "color": "#d98f4e",
+      "tagline": "Thick, fluffy, scratch-style pancakes with plain milk",
+      "description": "Thick, fluffy, scratch-style pancakes, golden at the edges and soft in the middle. Uses regular milk.",
+      "ingredients": [
+        "All-purpose flour",
+        "sugar",
+        "baking powder",
+        "sea salt"
+      ],
+      "contains": "Wheat. Prepared pancakes also contain milk and egg.",
+      "sizes": [
+        "8 oz",
+        "16 oz",
+        "32 oz",
+        "64 oz"
+      ],
+      "yield": "The 8 oz jar is one family breakfast: 8 to 10 pancakes.",
+      "labelDirections": "Whisk the milk, egg and butter. Use the whole jar. Stir until just combined; a few lumps are fine. Rest 5-10 minutes. Cook on a greased griddle over medium heat, 1/4 cup batter per pancake, flipping when bubbles form and edges look set, about 2 minutes per side. Add a splash more milk if the batter is too thick.",
+      "tags": [
+        "breakfast",
+        "sweet",
+        "comfort"
+      ],
+      "bestFor": [
+        "Saturday pancake stacks",
+        "Pancakes with fruit or chips",
+        "Breakfast for a crowd"
+      ],
+      "dishes": [
+        "pancakes"
+      ],
+      "keywords": [
+        "pancake",
+        "pancakes",
+        "flapjack",
+        "griddle"
+      ],
+      "usage": {
+        "amount": "One 8 oz jar + milk, egg and butter makes 8 to 10 pancakes.",
+        "source": "label"
+      },
+      "howToAdd": "Whisk the milk, egg and butter, stir in the whole jar until just combined, rest 5-10 minutes, then cook on a hot greased griddle.",
+      "whenToAdd": "Mix and rest the batter first, then heat the griddle.",
+      "swaps": [
+        {
+          "id": "pancake-base-hs",
+          "label": "Dry base for pancakes",
+          "dish": [
+            "pancakes"
+          ],
+          "match": "\\b(all[- ]purpose flour|plain flour|flour|sugar|baking powder|salt)\\b",
+          "weight": 38,
+          "note": "The jar already holds the flour, sugar, baking powder and salt. Keep the milk, egg and butter."
+        },
+        {
+          "id": "pancake-mix-hs",
+          "label": "Boxed pancake mix",
+          "match": "\\b(pancake mix|pancake batter mix|bisquick)\\b",
+          "weight": 33,
+          "note": "Swap the box for the jar, following the label's milk, egg and butter."
+        }
+      ],
+      "cues": [
+        {
+          "pattern": "\\bmilk\\b",
+          "points": 4,
+          "why": "your recipe uses plain milk"
+        }
+      ]
+    },
+    {
+      "id": "cream-of-everything",
+      "name": "Cream of Everything",
+      "short": "Cream of Everything",
+      "emoji": "🥣",
+      "color": "#ecd9b0",
+      "tagline": "A garlic, onion and herb stand-in for canned cream soup",
+      "description": "A garlic, onion and herb base that stands in for cream-style condensed soup in family recipes, so casseroles, skillet dinners and cozy soups can taste homemade.",
+      "ingredients": [
+        "All-purpose flour",
+        "whole milk powder",
+        "cornstarch",
+        "nutritional yeast",
+        "sea salt",
+        "onion powder",
+        "garlic powder",
+        "parsley",
+        "black pepper",
+        "celery seed"
+      ],
+      "contains": "Wheat, milk.",
+      "sizes": [
+        "8 oz",
+        "32 oz",
+        "64 oz"
+      ],
+      "yield": "The 8 oz jar replaces about 2 cans of condensed soup.",
+      "labelDirections": "Whisk 45 g (1/3 cup) of mix into 240 g (1 cup) cold water until completely smooth. Bring to a simmer over medium-low heat, stirring constantly. Simmer 2-3 minutes until thick and bubbling. Add diced chicken, sauteed mushrooms or steamed broccoli for a custom soup.",
+      "tags": [
+        "creamy",
+        "garlic",
+        "onion",
+        "herby",
+        "savory",
+        "comfort",
+        "hearty"
+      ],
+      "bestFor": [
+        "Green bean casserole",
+        "Chicken and rice bakes",
+        "Tuna noodle casserole",
+        "Slow-cooker dinners",
+        "Creamy soups"
+      ],
+      "dishes": [
+        "casserole"
+      ],
+      "keywords": [
+        "casserole",
+        "cream of",
+        "condensed soup",
+        "slow cooker",
+        "crock pot",
+        "bake",
+        "hotdish"
+      ],
+      "usage": {
+        "amount": "1/3 cup of mix + 1 cup cold water stands in for one can of condensed soup.",
+        "source": "label"
+      },
+      "howToAdd": "Whisk the mix into cold water until smooth, simmer 2-3 minutes until thick, then use it wherever the recipe calls for a can of cream soup.",
+      "whenToAdd": "Make the sauce first, then stir it into the recipe at the point the can would go in. For slow cookers, thicken it on the stove, then add.",
+      "swaps": [
+        {
+          "id": "cream-soup",
+          "label": "Canned cream soup",
+          "match": "\\b(cream of (mushroom|chicken|celery|onion|potato|broccoli|everything|asparagus)( soup)?|condensed (cream )?(of )?(mushroom |chicken |celery )?soup|cans? (of )?(condensed )?cream)\\b",
+          "weight": 50,
+          "note": "Replace each can with 1/3 cup of mix whisked into 1 cup cold water, simmered until thick."
+        },
+        {
+          "id": "cream-seasoning",
+          "label": "Garlic, onion and celery seasoning for creamy dishes",
+          "dish": [
+            "casserole"
+          ],
+          "match": "\\b(garlic powder|onion powder|celery seed|parsley|flour|cornstarch)\\b",
+          "weight": 12,
+          "note": "The jar already holds these, so you can usually skip them (taste and adjust)."
+        }
+      ],
+      "cues": [
+        {
+          "pattern": "casserole|bake[sd]?\\b|skillet|slow cooker|crock ?pot",
+          "points": 8,
+          "why": "casseroles and skillet dinners are what this jar is for"
+        },
+        {
+          "pattern": "mushroom|broccoli|green bean|noodle|rice",
+          "points": 4,
+          "why": "classic cream-soup partners"
+        },
+        {
+          "pattern": "chowder|bisque|creamy soup|cream soup",
+          "points": 8,
+          "why": "creamy soups are a good home for this base"
+        }
+      ]
+    },
+    {
+      "id": "chicken-style-bouillon",
+      "name": "Chicken-Style Bouillon",
+      "short": "Chicken-Style Bouillon",
+      "emoji": "🍲",
+      "color": "#e6c36a",
+      "tagline": "Cozy, savory broth (contains no chicken)",
+      "description": "Contains no chicken. It gets its flavor from nutritional yeast and herbs, and makes a cozy savory broth for soups, stews and weeknight skillet suppers.",
+      "ingredients": [
+        "Nutritional yeast",
+        "sea salt",
+        "onion powder",
+        "garlic powder",
+        "poultry seasoning",
+        "turmeric",
+        "parsley",
+        "celery seed",
+        "black pepper"
+      ],
+      "contains": "May contain wheat and soy.",
+      "sizes": [
+        "8 oz",
+        "16 oz",
+        "32 oz",
+        "64 oz"
+      ],
+      "yield": "The 8 oz jar makes 16 to 18 cups of broth.",
+      "labelDirections": "Stir 1 Tbsp of mix into 1 cup hot water. Adjust to taste. Store airtight in a cool, dry place.",
+      "tags": [
+        "savory",
+        "herby",
+        "garlic",
+        "onion"
+      ],
+      "bestFor": [
+        "Chicken noodle soup",
+        "Rice and grains",
+        "Stews",
+        "Weeknight skillet suppers"
+      ],
+      "dishes": [
+        "soup",
+        "rice"
+      ],
+      "keywords": [
+        "broth",
+        "stock",
+        "chicken noodle",
+        "noodle soup",
+        "rice",
+        "risotto",
+        "stew",
+        "dumplings"
+      ],
+      "usage": {
+        "amount": "1 Tbsp of mix per 1 cup of hot water makes 1 cup of broth. Adjust to taste.",
+        "source": "label"
+      },
+      "howToAdd": "Stir it into the hot water the recipe uses for broth, then use that liquid as written. Taste before adding extra salt, since the jar is already seasoned.",
+      "whenToAdd": "At the start, when the recipe adds broth or stock, or in the cooking water for rice and noodles (a tip).",
+      "swaps": [
+        {
+          "id": "chicken-broth",
+          "label": "Chicken broth, stock or bouillon cubes",
+          "match": "\\b((chicken|turkey|vegetable|veggie) (broth|stock|bouillon|boullion|base)|bouillon cubes?|stock cubes?|broth|stock)\\b",
+          "weight": 45,
+          "note": "Use 1 Tbsp of mix per 1 cup of hot water in place of each cup of broth.",
+          "exclude": "beef|mushroom|seafood|fish|clam|ham\\b"
+        },
+        {
+          "id": "chicken-seasoning",
+          "label": "Poultry seasoning, onion and garlic powder, celery seed, parsley",
+          "dish": [
+            "soup",
+            "rice"
+          ],
+          "match": "\\b(poultry seasoning|onion powder|garlic powder|celery seed|parsley|turmeric)\\b",
+          "weight": 12,
+          "note": "The jar already holds these. Add the mix first and taste before adding more."
+        }
+      ],
+      "cues": [
+        {
+          "pattern": "chicken|noodle|rice|turkey",
+          "points": 6,
+          "why": "a gentle poultry-style broth suits this"
+        }
+      ]
+    },
+    {
+      "id": "beef-bouillon",
+      "name": "Beef Bouillon",
+      "short": "Beef Bouillon",
+      "emoji": "🥩",
+      "color": "#a8603c",
+      "tagline": "Rich, savory, deep broth",
+      "description": "Rich and savory, made with mushroom powder, onion and spices. It gives skillet suppers, roasts and gravies a deep, hearty flavor.",
+      "ingredients": [
+        "Nutritional yeast",
+        "shiitake mushroom powder",
+        "sea salt",
+        "onion powder",
+        "garlic powder",
+        "tomato powder",
+        "unsweetened cocoa powder",
+        "black pepper",
+        "oregano"
+      ],
+      "contains": "May contain wheat and soy.",
+      "sizes": [
+        "8 oz",
+        "16 oz",
+        "32 oz",
+        "64 oz"
+      ],
+      "yield": "The 8 oz jar makes about 45 cups of broth.",
+      "labelDirections": "Stir 1 tsp of mix into 1 cup hot water. Add more to preferred taste.",
+      "tags": [
+        "savory",
+        "hearty",
+        "garlic",
+        "onion",
+        "herby"
+      ],
+      "bestFor": [
+        "Pot roast",
+        "Beef stew",
+        "Beef gravy and au jus",
+        "Stroganoff",
+        "Chili"
+      ],
+      "dishes": [
+        "soup",
+        "roast"
+      ],
+      "keywords": [
+        "beef",
+        "roast",
+        "pot roast",
+        "stew",
+        "stroganoff",
+        "chili",
+        "au jus",
+        "french dip",
+        "short rib",
+        "brisket"
+      ],
+      "usage": {
+        "amount": "1 tsp of mix per 1 cup of hot water makes 1 cup of broth. Add more to taste.",
+        "source": "label"
+      },
+      "howToAdd": "Stir it into the hot water the recipe uses for beef broth, then use that liquid as written. It is concentrated, so start with the label amount.",
+      "whenToAdd": "At the start, when the recipe adds beef broth, and again at the end to adjust a gravy or sauce (a tip).",
+      "swaps": [
+        {
+          "id": "beef-broth",
+          "label": "Beef broth, stock, base or bouillon cubes",
+          "match": "\\b(beef (broth|stock|bouillon|boullion|base|consomm[eé])|bouillon cubes?|stock cubes?|better than bouillon|au jus)\\b",
+          "weight": 50,
+          "note": "Use 1 tsp of mix per 1 cup of hot water in place of each cup of beef broth."
+        },
+        {
+          "id": "beef-seasoning",
+          "label": "Onion powder, garlic powder, tomato powder, oregano",
+          "dish": [
+            "roast",
+            "soup"
+          ],
+          "match": "\\b(onion powder|garlic powder|tomato powder|oregano|worcestershire)\\b",
+          "weight": 10,
+          "note": "The jar already holds onion, garlic, tomato and oregano. Taste before adding more."
+        }
+      ],
+      "cues": [
+        {
+          "pattern": "beef|roast|brisket|short rib|stew meat|chuck|steak",
+          "points": 12,
+          "why": "beef dish: this is the broth made for it"
+        },
+        {
+          "pattern": "stroganoff|chili|gravy",
+          "points": 4,
+          "why": "deep, savory sauces love beef bouillon"
+        }
+      ]
+    },
+    {
+      "id": "sloppy-joe",
+      "name": "Sloppy Joe",
+      "short": "Sloppy Joe",
+      "emoji": "🍔",
+      "color": "#c9553b",
+      "tagline": "A savory, slightly sweet sloppy joe mix",
+      "description": "A savory mix for sloppy joes: an easy homemade supper for busy weeknights, piled on buns or served however your family likes it.",
+      "ingredients": [
+        "Brown sugar",
+        "paprika",
+        "sea salt",
+        "chili powder",
+        "onion powder",
+        "dry mustard",
+        "black pepper"
+      ],
+      "contains": "No major allergens in the listed ingredients. Ask about allergens.",
+      "sizes": [
+        "8 oz",
+        "16 oz",
+        "32 oz"
+      ],
+      "yield": "The 8 oz jar makes about 3 to 4 meals.",
+      "labelDirections": "Brown and drain the meat. Stir in 4 Tbsp of mix, the beef broth and the ketchup. Simmer 8-10 minutes until thick. Add more mix to taste. 454 g (1 lb) of meat makes about 4 sandwiches.",
+      "tags": [
+        "sweet",
+        "tangy",
+        "smoky",
+        "spicy",
+        "hearty"
+      ],
+      "bestFor": [
+        "Sloppy joe sandwiches",
+        "Weeknight ground beef suppers",
+        "Potluck and game day"
+      ],
+      "dishes": [
+        "sloppy"
+      ],
+      "keywords": [
+        "sloppy",
+        "sloppy joe",
+        "manwich",
+        "ground beef",
+        "hamburger",
+        "buns"
+      ],
+      "usage": {
+        "amount": "4 Tbsp of mix per 1 lb of meat (about 4 sandwiches), plus beef broth and ketchup.",
+        "source": "label"
+      },
+      "howToAdd": "Stir 4 Tbsp of mix per pound of browned, drained meat into the beef broth and ketchup, then simmer until thick.",
+      "whenToAdd": "After the meat is browned and drained, in place of the seasonings you would measure.",
+      "swaps": [
+        {
+          "id": "sloppy-seasoning",
+          "label": "Sloppy joe seasoning blend",
+          "dish": [
+            "sloppy"
+          ],
+          "match": "\\b(brown sugar|sugar|paprika|chili powder|onion powder|dry mustard|mustard powder|ground mustard|black pepper|pepper|salt)\\b",
+          "weight": 45,
+          "note": "The jar already holds the brown sugar, paprika, chili powder, onion powder, mustard, salt and pepper. Keep the meat, beef broth and ketchup."
+        },
+        {
+          "id": "sloppy-packet",
+          "label": "Sloppy joe seasoning packet or canned sauce",
+          "match": "\\b(sloppy joe (seasoning|mix|sauce)|manwich)\\b",
+          "weight": 40,
+          "note": "Swap the packet or can for 4 Tbsp of mix per pound of meat."
+        }
+      ],
+      "cues": [
+        {
+          "pattern": "ground beef|hamburger|ground turkey|buns",
+          "points": 6,
+          "why": "ground meat on a bun is what this jar is for"
+        },
+        {
+          "pattern": "ketchup|brown sugar",
+          "points": 3,
+          "why": "the recipe has the classic sweet-tangy base"
+        }
+      ]
+    },
+    {
+      "id": "creamy-garlic-pasta",
+      "name": "Creamy Garlic Pasta",
+      "short": "Creamy Garlic Pasta",
+      "emoji": "🍝",
+      "color": "#f2e6c6",
+      "tagline": "A cozy, creamy garlic supper in a jar",
+      "description": "A cozy, creamy garlic supper that feels special without being fussy. A weeknight pasta night in a jar.",
+      "ingredients": [
+        "Whole milk powder",
+        "cornstarch",
+        "garlic powder",
+        "onion powder",
+        "sea salt",
+        "parsley",
+        "black pepper"
+      ],
+      "contains": "Milk. Ask about allergens.",
+      "sizes": [
+        "8 oz",
+        "32 oz",
+        "64 oz"
+      ],
+      "yield": "The 8 oz jar makes one family pasta meal (serves 4 to 6).",
+      "labelDirections": "Cook and drain the pasta. Whisk the jar into the milk, add the butter and simmer 2-3 minutes, stirring regularly, until creamy. Off heat, stir in the Parmesan. Toss with the pasta.",
+      "tags": [
+        "creamy",
+        "garlic",
+        "comfort",
+        "savory"
+      ],
+      "bestFor": [
+        "Fettuccine and penne",
+        "Creamy garlic chicken pasta",
+        "Pasta with broccoli",
+        "Weeknight suppers"
+      ],
+      "dishes": [
+        "pasta"
+      ],
+      "keywords": [
+        "pasta",
+        "alfredo",
+        "fettuccine",
+        "penne",
+        "linguine",
+        "spaghetti",
+        "garlic parmesan",
+        "noodles"
+      ],
+      "usage": {
+        "amount": "One 8 oz jar + milk, butter and Parmesan sauces one family pasta meal (serves 4 to 6).",
+        "source": "label"
+      },
+      "howToAdd": "Whisk the jar into milk, add butter, simmer 2-3 minutes until creamy, stir in Parmesan off the heat, then toss with the pasta.",
+      "whenToAdd": "Start the sauce as the pasta finishes cooking, then toss everything together right away.",
+      "swaps": [
+        {
+          "id": "cream-sauce",
+          "label": "Alfredo, garlic cream or heavy-cream sauce",
+          "match": "\\b(alfredo( sauce)?|heavy cream|heavy whipping cream|whipping cream|garlic (cream|parmesan) sauce|cream sauce)\\b",
+          "weight": 45,
+          "note": "Replace the cream sauce with the jar, milk, butter and Parmesan, following the label."
+        },
+        {
+          "id": "pasta-seasoning",
+          "label": "Garlic, onion, parsley and thickener for a pasta sauce",
+          "dish": [
+            "pasta"
+          ],
+          "match": "\\b(garlic powder|onion powder|parsley|flour|cornstarch|salt|black pepper)\\b",
+          "weight": 15,
+          "note": "The jar already holds these. Skip them and taste at the end."
+        }
+      ],
+      "cues": [
+        {
+          "pattern": "parmesan|alfredo|garlic",
+          "points": 6,
+          "why": "garlic and Parmesan are this jar's home turf"
+        }
+      ]
+    }
+  ],
+  "matcher": {
+    "scoring": {
+      "dish": 30,
+      "swapCap": 55,
+      "overlapPerIngredient": 3,
+      "overlapCap": 12,
+      "flavorPerTag": 3,
+      "flavorCap": 9,
+      "keywordPerHit": 3,
+      "keywordCap": 9,
+      "cueCap": 14,
+      "minimum": 20
+    },
+    "dishTypes": [
+      {
+        "id": "biscuits",
+        "label": "Biscuits",
+        "pattern": "\\bbiscuits?\\b|shortcake"
+      },
+      {
+        "id": "gravy",
+        "label": "Gravy",
+        "pattern": "\\bgravy\\b"
+      },
+      {
+        "id": "cornbread",
+        "label": "Cornbread",
+        "pattern": "corn ?bread|corn muffins?"
+      },
+      {
+        "id": "pancakes",
+        "label": "Pancakes",
+        "pattern": "pancakes?|flapjacks?"
+      },
+      {
+        "id": "casserole",
+        "label": "Casserole or bake",
+        "pattern": "casserole|hotdish|one[- ]pot|skillet (dinner|supper|meal)|baked (ziti|pasta|chicken|rice)"
+      },
+      {
+        "id": "soup",
+        "label": "Soup or stew",
+        "pattern": "\\b(soup|stew|chowder|chili|bisque)\\b"
+      },
+      {
+        "id": "rice",
+        "label": "Rice or grains",
+        "pattern": "\\b(rice|risotto|pilaf|quinoa|couscous)\\b"
+      },
+      {
+        "id": "roast",
+        "label": "Roast or braise",
+        "pattern": "pot roast|\\broast\\b|braise|brisket|short ribs?|stroganoff"
+      },
+      {
+        "id": "sloppy",
+        "label": "Sloppy joes",
+        "pattern": "sloppy|manwich"
+      },
+      {
+        "id": "pasta",
+        "label": "Pasta",
+        "pattern": "\\b(pasta|alfredo|fettuccine|penne|linguine|spaghetti|macaroni|rigatoni|ziti)\\b"
+      }
+    ],
+    "flavorCues": [
+      {
+        "tag": "garlic",
+        "pattern": "garlic"
+      },
+      {
+        "tag": "onion",
+        "pattern": "onion|shallot|scallion"
+      },
+      {
+        "tag": "creamy",
+        "pattern": "cream|milk|cheese|butter|parmesan"
+      },
+      {
+        "tag": "spicy",
+        "pattern": "chili|cayenne|jalape|red pepper|hot sauce|paprika"
+      },
+      {
+        "tag": "smoky",
+        "pattern": "smoked|smoky|bacon|bbq|barbecue|paprika"
+      },
+      {
+        "tag": "sweet",
+        "pattern": "sugar|honey|maple|syrup|molasses"
+      },
+      {
+        "tag": "tangy",
+        "pattern": "vinegar|lemon|mustard|buttermilk|ketchup"
+      },
+      {
+        "tag": "herby",
+        "pattern": "thyme|sage|oregano|parsley|rosemary|italian seasoning|poultry seasoning|basil"
+      },
+      {
+        "tag": "hearty",
+        "pattern": "beef|roast|stew|potato|sausage|pork"
+      },
+      {
+        "tag": "breakfast",
+        "pattern": "breakfast|pancake|biscuit|syrup|waffle|brunch"
+      },
+      {
+        "tag": "peppery",
+        "pattern": "black pepper|peppery|cracked pepper"
+      },
+      {
+        "tag": "buttery",
+        "pattern": "butter"
+      },
+      {
+        "tag": "comfort",
+        "pattern": "casserole|gravy|mashed|soup|stew|bake|skillet"
+      },
+      {
+        "tag": "savory",
+        "pattern": "broth|stock|bouillon|salt|gravy|roast"
+      }
+    ],
+    "spices": [
+      "garlic powder",
+      "onion powder",
+      "paprika",
+      "chili powder",
+      "dry mustard",
+      "mustard powder",
+      "ground mustard",
+      "black pepper",
+      "pepper",
+      "salt",
+      "sea salt",
+      "oregano",
+      "thyme",
+      "sage",
+      "parsley",
+      "celery seed",
+      "poultry seasoning",
+      "turmeric",
+      "cumin",
+      "cinnamon",
+      "brown sugar",
+      "sugar",
+      "cocoa powder",
+      "nutritional yeast",
+      "tomato powder",
+      "cayenne",
+      "rosemary",
+      "italian seasoning",
+      "basil"
+    ],
+    "dishAdvice": {
+      "biscuits": "For biscuits, keep it cold: cold butter and cold buttermilk make taller layers (a tip).",
+      "gravy": "For gravy, whisk the mix into cool liquid first so it stays lump-free (a tip).",
+      "soup": "For soups, add the mix to the hot liquid early so the flavors have time to blend (a tip).",
+      "casserole": "For bakes, thicken the sauce on the stove first, then stir it into the casserole (a tip).",
+      "sloppy": "For sloppy joes, drain the meat well so the sauce can thicken (a tip).",
+      "pasta": "For pasta, save a splash of pasta water to loosen the sauce if it thickens (a tip)."
+    },
+    "generalTip": "No label amount covers this recipe, so start with about 1 tbsp per lb of food, taste, and adjust. This is a general tip, not a label claim."
+  }
+}

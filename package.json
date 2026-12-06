@@ -1,0 +1,12 @@
+{
+  "name": "cosmic-cowboy-recipe-matcher",
+  "version": "1.0.0",
+  "description": "Paste or photograph a recipe and see which Cosmic Cowboy dry-mix jars fit it. Runs entirely in the browser.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/matcher.test.js",
+    "test:browser": "node tests/browser.test.js",
+    "serve": "python3 -m http.server 8080"
+  }
+}

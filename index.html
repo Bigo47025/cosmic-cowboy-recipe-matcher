@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cosmic Cowboy Recipe Matcher</title>
+<meta name="description" content="Paste a recipe or snap a photo of one and see which Cosmic Cowboy dry-mix jars fit it. Runs entirely on your device.">
+<meta name="theme-color" content="#0b1230">
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <img class="logo" src="assets/logo.png" alt="Cosmic Cowboy logo: a cowboy on a cow under a UFO">
+    <p class="eyebrow">Cosmic Cowboy · Homestead Goods</p>
+    <h1>Recipe Matcher</h1>
+    <p class="lede">Paste a recipe, upload a text file, or snap a photo of a recipe card. We'll show which of our jars fit it, how much to use, and what it can replace.</p>
+    <div class="privacy" role="note"><span aria-hidden="true">🔒</span><span><b>Everything runs on your device.</b> No recipe or photo ever leaves your browser: no uploads, no accounts, no tracking.</span></div>
+  </header>
+
+  <main>
+    <section class="card gold" aria-labelledby="in-h">
+      <h2 id="in-h">1. Bring a recipe</h2>
+      <label class="field" for="recipe">Paste the recipe here (title, ingredients, directions)</label>
+      <textarea id="recipe" placeholder="Green Bean Casserole&#10;&#10;Ingredients&#10;2 cans green beans&#10;1 can cream of mushroom soup&#10;..."></textarea>
+      <div class="row" style="margin-top:10px">
+        <label class="btn orange" for="cam" id="camBtn">📷 Snap a photo</label>
+        <label class="btn ghost" for="imgFile">🖼️ Upload a photo</label>
+        <label class="btn ghost" for="txtFile">📄 Upload .txt / .md</label>
+        <input class="sr" type="file" id="cam" accept="image/*" capture="environment">
+        <input class="sr" type="file" id="imgFile" accept="image/*">
+        <input class="sr" type="file" id="txtFile" accept=".txt,.md,.markdown,text/plain,text/markdown">
+      </div>
+      <div id="ocrBox" class="hidden" aria-live="polite">
+        <div class="progress" role="progressbar" aria-label="Reading the photo" aria-valuemin="0" aria-valuemax="100"><i id="ocrBar"></i></div>
+        <p class="small muted" id="ocrMsg">Reading the photo…</p>
+      </div>
+      <p class="small muted" style="margin:8px 0 0">Photo text is read on your device with an open-source OCR engine. Check the text it finds, fix any mistakes, then match.</p>
+      <p class="muted small" style="margin:12px 0 4px"><b>Or try a sample:</b></p>
+      <div id="samples" class="row"></div>
+      <div class="row" style="margin-top:14px">
+        <button class="btn" id="go" type="button">Find my jars</button>
+        <button class="btn ghost" id="clear" type="button">Clear</button>
+      </div>
+    </section>
+
+    <section id="results" class="hidden" aria-live="polite" aria-labelledby="res-h">
+      <h2 id="res-h" style="margin-top:22px">2. Your jar matches</h2>
+      <div class="card" id="summary"></div>
+      <div id="jars"></div>
+      <div class="card no-print" id="shareBox">
+        <h3>Share your result</h3>
+        <canvas id="cardCanvas" class="preview" aria-label="Preview of your result card"></canvas>
+        <div class="row center">
+          <button class="btn" id="shareBtn" type="button">📤 Share card</button>
+          <button class="btn ghost" id="dlBtn" type="button">⬇️ Download image</button>
+          <button class="btn ghost" id="copyBtn" type="button">📋 Copy as text</button>
+        </div>
+      </div>
+      <details class="card">
+        <summary>How the scoring works</summary>
+        <p class="small muted">Every jar is scored out of 100 with the same visible rules. Nothing is hidden and nothing is learned from you.</p>
+        <ul class="tight small" id="rules"></ul>
+        <p class="small muted">Scores from 60 are a great fit, 40 to 59 a good fit, 20 to 39 could work. Under 20 we don't show a jar.</p>
+      </details>
+      <details class="card">
+        <summary>See every jar's score</summary>
+        <table id="allScores"><thead><tr><th>Jar</th><th>Score</th></tr></thead><tbody></tbody></table>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <p>Jar names, ingredients, allergens and label directions come from the jar labels. Items marked <span class="badge-tip">tip</span> are general cooking guidance. The label on your jar is always the final word, and ask about allergens before gifting or serving.</p>
+    <p>Cosmic Cowboy · Homestead Goods · Pickup in Greendale, Indiana · <a href="https://bigo47025.github.io/cosmic-cowboy/">Visit the Cosmic Cowboy page</a></p>
+  </footer>
+</div>
+<script src="js/common.js"></script>
+<script src="js/matcher.js"></script>
+<script src="js/ocr.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
