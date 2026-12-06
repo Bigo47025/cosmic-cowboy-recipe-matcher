@@ -15,11 +15,11 @@ window.CCOCR = (function () {
     if (worker) return worker;
     if (loading) return loading;
     loading = (async function () {
-      await loadScript('vendor/tesseract/tesseract.min.js');
+      await loadScript('assets/vendor/tesseract/tesseract.min.js');
       var w = await Tesseract.createWorker('eng', 1, {
-        workerPath: 'vendor/tesseract/worker.min.js',
-        corePath: 'vendor/tesseract/core',
-        langPath: 'vendor/tesseract/lang',
+        workerPath: 'assets/vendor/tesseract/worker.min.js',
+        corePath: 'assets/vendor/tesseract/core',
+        langPath: 'assets/vendor/tesseract/lang',
         gzip: true,
         logger: function (m) { if (onProgress && typeof m.progress === 'number') onProgress(m.status, m.progress); }
       });

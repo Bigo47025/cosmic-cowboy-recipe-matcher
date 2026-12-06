@@ -1,5 +1,5 @@
 const test = require('node:test'), assert = require('node:assert/strict');
-const M = require('../js/matcher.js'), data = require('../data/products.json'), samples = require('../data/samples.json');
+const M = require('../assets/js/matcher.js'), data = require('../data/products.json'), samples = require('../data/samples.json');
 const top = (id) => M.matchRecipe(samples.find(s => s.id === id).text, data).top.map(r => r.jar.id);
 
 test('product data is complete and has no prices or costs', () => {

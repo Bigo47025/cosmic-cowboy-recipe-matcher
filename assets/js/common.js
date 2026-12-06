@@ -96,7 +96,7 @@ window.CC = (function () {
     ctx.strokeStyle = GOLD; ctx.lineWidth = 6; rr(ctx, 18, 18, w - 36, h - 36, 34); ctx.stroke();
     ctx.strokeStyle = ORANGE; ctx.lineWidth = 2; rr(ctx, 32, 32, w - 64, h - 64, 24); ctx.stroke();
     try {
-      var logo = await loadImage('assets/logo.png');
+      var logo = await loadImage('assets/img/logo.png');
       var lh = 120, lw = logo.width * lh / logo.height; ctx.save(); rr(ctx, 70, 62, lw, lh, 18); ctx.clip(); ctx.drawImage(logo, 70, 62, lw, lh); ctx.restore();
     } catch (e) { /* logo is optional */ }
     ctx.fillStyle = ORANGE; ctx.font = '700 26px Georgia, serif'; ctx.textAlign = 'left';

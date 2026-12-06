@@ -1,18 +1,22 @@
 <div align="center">
 
-<img src="assets/logo.png" alt="Cosmic Cowboy logo: a cowboy on a cow under a UFO" width="120">
+<a href="https://bigo47025.github.io/cosmic-cowboy-recipe-matcher/"><img src="docs/hero.png" alt="Cosmic Cowboy Recipe Matcher screenshot" width="100%"></a>
 
 # Cosmic Cowboy Recipe Matcher
 
-**Paste a recipe or snap a photo of one, and see which Cosmic Cowboy dry-mix jars fit it.**
+**Paste or snap a recipe and get the jars that fit it, how much to use and how to add it.**
 
-[**Open the live app**](https://bigo47025.github.io/cosmic-cowboy-recipe-matcher/)
+<a href="https://bigo47025.github.io/cosmic-cowboy-recipe-matcher/"><img alt="Live demo" src="https://img.shields.io/badge/Live_demo-open-f5b942?style=for-the-badge&logo=githubpages&logoColor=white"></a>
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+<a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/License-MIT-3fb950?style=for-the-badge"></a>
 
-<img src="screenshots/phone-results.png" alt="Phone screenshot of the matcher showing a Cream of Everything match for a green bean casserole" width="260"> &nbsp; <img src="screenshots/result-card.png" alt="Shareable result card with three jar matches" width="260">
+### [Open the live app →](https://bigo47025.github.io/cosmic-cowboy-recipe-matcher/)
 
 </div>
 
-## What it does
+**Paste a recipe or snap a photo of one, and see which Cosmic Cowboy dry-mix jars fit it.**
+
+## Features
 
 - **Bring a recipe three ways:** paste the text, upload a `.txt` or `.md` file, or upload or snap a photo of a recipe card. Photos are read with OCR, then you can fix any mistakes before matching.
 - **Reads the recipe:** finds the title, ingredient lines (with quantities like `2 1/2 lb` or `½ cup`), the dish type, and the flavors it leans on.
@@ -22,11 +26,9 @@
 - **Shareable result card:** share or download a PNG, or copy the result as text.
 - **Sample recipes** to try right away.
 
-## Your recipe never leaves your device
+## How it works
 
-Everything runs in the browser. There is no server, no account, no analytics and no upload. The OCR engine ([Tesseract.js](https://github.com/naptha/tesseract.js), Apache-2.0) and its English language data are **bundled in this repo** under `vendor/`, so even the photo reader loads from the same site and makes no outside requests. The browser tests check this: every request stays on the site and none send data out.
-
-## How the matcher scores a jar
+### How the matcher scores a jar
 
 | Rule | Points | What it looks for |
 | --- | --- | --- |
@@ -39,11 +41,28 @@ Everything runs in the browser. There is no server, no account, no analytics and
 
 60 and up is a great fit, 40 to 59 a good fit, 20 to 39 could work. Below 20 no jar is shown. All weights live in `data/products.json`, so you can read or change them.
 
-## The product data
+### The product data
 
 [`data/products.json`](data/products.json) holds the 11 dry-mix jars: name, label ingredients, allergens, sizes, label directions, flavor tags, best-for dishes, matching keywords and swap rules. Amounts marked **from the label** come from the jar label. Anything else is clearly worded as a general tip ("start with about 1 tbsp per lb, taste and adjust"). The label on the jar is always the final word, and allergens are worth asking about before you serve or gift anything. No prices are included.
 
-## Run it locally
+## Privacy
+
+Everything runs in the browser. There is no server, no account, no analytics and no upload. The OCR engine ([Tesseract.js](https://github.com/naptha/tesseract.js), Apache-2.0) and its English language data are **bundled in this repo** under `vendor/`, so even the photo reader loads from the same site and makes no outside requests. The browser tests check this: every request stays on the site and none send data out.
+
+## Tech
+
+- JavaScript
+- Tesseract.js (on-device OCR)
+- JSON data
+- No build step, no framework, no server: static files on GitHub Pages
+
+## Run locally
+
+```sh
+git clone https://github.com/Bigo47025/cosmic-cowboy-recipe-matcher.git
+cd cosmic-cowboy-recipe-matcher
+python3 -m http.server 8000   # then open http://localhost:8000
+```
 
 ```bash
 npm run serve          # then open http://localhost:8080
@@ -51,21 +70,44 @@ npm test               # unit tests for the parser and matcher (Node 18+)
 npm run test:browser   # headless Chromium checks (needs puppeteer-core and Chrome)
 ```
 
-## Project layout
+## Project structure
 
+```text
+cosmic-cowboy-recipe-matcher/
+├── assets/
+│   ├── css/  # styles
+│   │   └── style.css
+│   ├── img/  # icons and images
+│   │   └── logo.png
+│   ├── js/  # app code
+│   │   ├── app.js
+│   │   ├── common.js
+│   │   ├── matcher.js
+│   │   └── ocr.js
+│   └── vendor/  (9 files)
+├── data/  # data files the app reads
+│   ├── products.json
+│   └── samples.json
+├── docs/
+│   ├── screenshots/  # screenshots used in this README
+│   │   ├── desktop-results.png
+│   │   ├── desktop-top.png
+│   │   ├── phone-results.png
+│   │   ├── phone-top.png
+│   │   └── result-card.png
+│   ├── hero.png  # README hero image
+│   └── social-preview.png  # 1280×640 link preview image
+├── tests/  # automated tests
+│   ├── browser.test.js
+│   └── matcher.test.js
+├── index.html  # the page (GitHub Pages serves it from the repo root)
+├── LICENSE  # MIT
+├── package.json
+└── README.md
 ```
-index.html          the app
-js/matcher.js       parser + scorer (pure functions, unit tested)
-js/ocr.js           photo -> text with the bundled Tesseract.js
-js/app.js           UI, result card
-data/products.json  jars, scoring rules, dish and flavor lists
-data/samples.json   sample recipes
-vendor/tesseract/   OCR engine and English data (offline)
-tests/              unit and browser tests
-```
-
-Cosmic Cowboy is a small homestead-goods brand from Greater Cincinnati. Pickup is in Greendale, Indiana. See the [Cosmic Cowboy page](https://bigo47025.github.io/cosmic-cowboy/).
 
 ## License
 
-MIT for the code. Tesseract.js and its core are Apache-2.0 (see `vendor/tesseract/`). Brand marks belong to Cosmic Cowboy.
+Released under the [MIT License](LICENSE).
+
+MIT for the code. Tesseract.js and its core are Apache-2.0 (see `assets/vendor/tesseract/`). Brand marks belong to Cosmic Cowboy.
